@@ -1,0 +1,24 @@
+# Publishes the Wikidown wiki to GitHub Pages with `wikidown export-html`.
+# Settings → Pages → Source must be "GitHub Actions". Written by `wikidown pages`.
+name: pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  pages:
+    uses: markdav-is/Wikidown/.github/workflows/wiki-pages.yml@main
+    with:
+      root: docs
+      # cli-version: 0.14.0   # pin a Wikidown.Cli version; default is the latest

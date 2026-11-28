@@ -1,0 +1,1 @@
+{"IsEncrypted":false,"Values":{"AzureWebJobsStorage":"UseDevelopmentStorage=true","FUNCTIONS_WORKER_RUNTIME":"dotnet-isolated","KeyVaultUri":"","ZohoClientId":"<only for local runs without Key Vault>","ZohoClientSecret":"<only for local runs without Key Vault>","ZohoRefreshToken":"<only for local runs without Key Vault>"}}

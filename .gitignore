@@ -1,0 +1,20 @@
+# .NET / Azure Functions
+bin/
+obj/
+out/
+*.user
+local.settings.json
+.python_packages/
+worker-binaries/
+
+# Secrets and local config - never commit
+*.local.json
+appsettings.*.json
+.env
+.env.*
+
+# OS / editor
+.DS_Store
+.vs/
+.idea/
+*.swp
